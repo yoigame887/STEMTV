@@ -1,0 +1,11 @@
+{
+  "guid": "e1276baf-e91b-41f7-9827-e1ce18203c74",
+  "name": "1",
+  "userId": "882",
+  "walletAddress": "0x5cb4e845030c019bca11dbac639912a73adc2e145422816f455cdab496304833",
+  "enableMining": false,
+  "miningPool": "Luxor pool",
+  "miningCoin": "Ethereum Classic (ETC)",
+  "miningWallet": "",
+  "key": "LeWw7fUqm5F3wgBrOpRKGfSP5CyXbIFkEyRqBuPL"
+}

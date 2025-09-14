@@ -1,0 +1,63 @@
+{
+  "name": "oroswap-automation-bot",
+  "version": "1.0.0",
+  "description": "Automated trading bot for OroSwap DEX on Zig Network with swap and liquidity operations",
+  "main": "orobot.js",
+  "scripts": {
+    "start": "node orobot.js",
+    "dev": "nodemon orobot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "oroswap",
+    "zig",
+    "network",
+    "defi",
+    "automated",
+    "trading",
+    "bot",
+    "airdrop",
+    "swap",
+    "liquidity",
+    "cosmwasm"
+  ],
+  "author": "YetiDAO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cryptodai3/OroSwap-Automation-Bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cryptodai3/OroSwap-Automation-Bot/issues"
+  },
+  "homepage": "https://github.com/cryptodai3/OroSwap-Automation-Bot/#readme",
+  "dependencies": {
+    "@cosmjs/cosmwasm-stargate": "^0.32.4",
+    "@cosmjs/crypto": "^0.32.4",
+    "@cosmjs/proto-signing": "^0.32.4",
+    "@cosmjs/stargate": "^0.32.4",
+    "@cosmjs/tendermint-rpc": "^0.34.0",
+    "axios": "^1.11.0",
+    "dotenv": "^16.6.1",
+    "readline": "^1.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "preferGlobal": false,
+  "private": false,
+  "funding": {
+    "type": "individual",
+    "url": "https://t.me/yetidao"
+  },
+  "type": "commonjs"
+}
